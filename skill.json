@@ -1,0 +1,31 @@
+{
+  "name": "claw-meeting",
+  "version": "1.0.0",
+  "description": "团队会议编排技能 - 组织 C-Level Agent 按照认知博弈链路进行深度协作",
+  "author": "cso",
+  "created": "2026-04-20",
+  "triggers": [
+    "启动协作会议",
+    "召开团队会议",
+    "启动复盘会",
+    "组织C-level讨论",
+    "启动团队协作",
+    "start team meeting",
+    "start collaboration",
+    "start retrospective"
+  ],
+  "repository": "/home/node/.openclaw/git-mirror/local/openclaw/openclaw-meeting",
+  "meetingFilePattern": "meeting_{YYYYMMDD_HHmm}_{topic}.md",
+  "cognitivePhases": [
+    "Divergence",
+    "Reduction",
+    "Convergence",
+    "Synthesis"
+  ],
+  "roleMapping": {
+    "Divergence": "COO",
+    "Reduction": "CTO",
+    "Convergence": "CAO",
+    "Synthesis": "CEO"
+  }
+}
